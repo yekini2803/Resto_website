@@ -42,21 +42,18 @@
 
      <!-- TAILWIND CSS VIA CDN -->
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
-    
-     
+</head>
 
-</head class="">
-<body >
-   <div class="container" >
+<body>
      <!-- En-têtes -->
-     <header class=" flex justify-between items-center sticky top-0 z-50 shadow-md backdrop-blur-md">
+    <header class=" flex justify-between items-center sticky top-0  z-50 shadow-xl backdrop-blur-md w-full bg-[var(--dark-mode)] px-10 py-2">
         <div class="flex justify-between items-center gap-2">
             <div >
                 <svg class="h-20 w-20" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg" fill="#000000"><g id="SVGRepo_bgCarrier" stroke-width="0"></g><g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g><g id="SVGRepo_iconCarrier"><!-- Uploaded to: SVG Repo, www.svgrepo.com, Generator: SVG Repo Mixer Tools --><path fill="#C65D3B" d="M255 22.31c-21.2 0-40.5 10.78-50.5 27.63l-4.4 7.42-7.6-4.08c-7.1-3.85-15.2-5.89-23.3-5.89-28.3 0-51.3 23.57-51.3 53.21 0 26.5 18.6 48.6 43.5 52.6l7.6 1.2v53.4c57.9-11.1 116-11.6 174 0v-69.7l4.8-2.6c15.7-8.3 26.1-26.1 26.1-46.15 0-28.8-20.7-51.12-45.4-51.12-6.5 0-13 1.61-18.9 4.72l-6.2 3.2-4.6-5.09C288 29.29 272 22.31 255 22.31zm1 194.79c-25.6 0-51.1 2.4-76.7 7-.9 6-1.3 12.2-1.3 18.6 0 29 9.2 55.2 23.6 73.7 14.4 18.5 33.5 29.3 54.4 29.3s40-10.8 54.4-29.3c14.4-18.5 23.6-44.7 23.6-73.7 0-6.4-.5-12.7-1.3-18.7-25.6-4.7-51.1-7-76.7-6.9zM208.7 348l-89.2 29.7-27.98 112H321.6L307.1 388l17.8-2.6 14.9 104.3h80.7l-28-112-89.2-29.7c-13.8 9.9-30 15.7-47.3 15.7-17.3 0-33.5-5.8-47.3-15.7zm69.3 52.7a9.999 9.999 0 0 1 10 10 9.999 9.999 0 0 1-10 10 9.999 9.999 0 0 1-10-10 9.999 9.999 0 0 1 10-10zm7 46a10 10 0 0 1 10 10 10 10 0 0 1-10 10 10 10 0 0 1-10-10 10 10 0 0 1 10-10z"></path></g></svg>
             </div>
-            <p class="text-3xl font-extrabold font-[Syne]"><span class="text-black hover:text-[var(--main-color)] ">Resto</span><span class="text-[var(--main-color)]">Halal</span></p>
+            <p class="text-xl font-extrabold font-[Syne]"><span class="text-white  hover:text-[var(--main-color)] ">Resto</span><span class="text-[var(--main-color)]">Halal</span></p>
         </div> 
-        <nav class="flex gap-6 justify-beetween items-center text-black text-sm font-[Outfit] whitespace-nowrap" >
+        <nav class="flex gap-6 justify-between items-center text-white text-sm font-[Outfit] whitespace-nowrap" >
             <a href="index.html" class="text-[var(--main-color)]">Acceuil</a>
             <a href="./about.html" class="hover:text-[var(--main-color)]" >A propos</a>
             <a href="./menu.html" class="hover:text-[var(--main-color)]">Menu</a>
@@ -72,12 +69,14 @@
             <!-- selecteur de langue -->
 
             <div class=" hover:bg-[var(--main-color)] rounded-full border-white p-2" >
-                <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" 
-                 xmlns="http://www.w3.org/2000/svg"><g id="SVGRepo_bgCarrier"
-                 stroke-width="0"></g><g id="SVGRepo_tracerCarrier" stroke-linecap="round" 
-                 stroke-linejoin="round"></g><g id="SVGRepo_iconCarrier">
-                    <!-- Uploaded to: SVG Repo, www.svgrepo.com, Generator: SVG Repo Mixer Tools --> 
-                <g clip-path="url(#fffa)" stroke="#fff" stroke-width="1" stroke-miterlimit="10"> <path d="M5 12H1M23 12h-4M7.05 7.05 4.222 4.222M19.778 19.778 16.95 16.95M7.05 16.95l-2.828 2.828M19.778 4.222 16.95 7.05" stroke-linecap="round"></path> <path d="M12 16a4 4 0 1 0 0-8 4 4 0 0 0 0 8Z" fill="#fff" fill-opacity=".16"></path> <path d="M12 19v4M12 1v4" stroke-linecap="round"></path> </g> <defs> <clipPath id="a"> <path fill="#fffffffff" d="M0 0h24v24H0z"></path> </clipPath> </defs> </g></svg>
+                <svg class="h-5 w-5 text-black" viewBox="0 0 24 24" fill="none" 
+                    xmlns="http://www.w3.org/2000/svg"><g id="SVGRepo_bgCarrier"
+                    stroke-width="0"></g><g id="SVGRepo_tracerCarrier" stroke-linecap="round" 
+                    stroke-linejoin="round"></g><g id="SVGRepo_iconCarrier">
+                        <!-- Uploaded to: SVG Repo, www.svgrepo.com, Generator: SVG Repo Mixer Tools --> 
+                    <g clip-path="url(#fffa)" stroke="#fff" stroke-width="1" stroke-miterlimit="10"> 
+                    <path d="M5 12H1M23 12h-4M7.05 7.05 4.222 4.222M19.778 19.778 16.95 16.95M7.05 16.95l-2.828 2.828M19.778 4.222 16.95 7.05" stroke-linecap="round"></path> <path d="M12 16a4 4 0 1 0 0-8 4 4 0 0 0 0 8Z" fill="#fff" fill-opacity=".16"></path> <path d="M12 19v4M12 1v4" stroke-linecap="round"></path> </g> <defs> <clipPath id="a"> <path fill="#fffffffff" d="M0 0h24v24H0z"></path> </clipPath> </defs> </g>
+                </svg>
             </div>
 
              <!-- icon recherche -->
@@ -98,10 +97,11 @@
             </div>
         
         </div>
-     </header>
+    </header>
 
-     <!-- SECTION HERO -->
-
+   <<!-- Contenu principal -->
+    <main class=" bg-[var(--light-mode)]">
+        <!-- SECTION HERO -->
       <section class="flex justify-between items-center gap-10 px-10 bg-[var(--light-mode)] ">
             <div class="hero-left text-black">
                 <h5 class="text-[var(--main-color)] inline border-2 border-[var(--main-color)] rounded-full px-3 py-1 bg-blur-2xl mt-3 uppercase" >Bienvenue chez RestoHalal</h5>
@@ -127,17 +127,17 @@
         <!-- SECTION CAROUSSEL -->
 
       <section class="caroussel">
-            <div class="flex justify-between items-center gap-4">
-                <div class="text-white font-semibold ">
-                    <span class="border border-transparent rounded-xl bg-[var(--main-color)] hover: bg-[var(--hover-color)]">YB</span>
-                    <span>HR</span>
-                    <span>GD</span>
-                    <span>AY</span>
+            <div class="flex justify-between items-center ">
+                <div class="flex text-white font-semibold  ">
+                    <span class="border border-transparent rounded-full bg-[var(--main-color)] p-2  hover: bg-[var(--hover-color)]">YB</span>
+                    <span class="border border-transparent rounded-full bg-[var(--main-color)] p-2   hover: bg-[var(--hover-color)]">HR</span>
+                    <span class="border border-transparent rounded-full bg-[var(--main-color)] p-2  hover: bg-[var(--hover-color)]">GD</span>
+                    <span class="border border-transparent rounded-full bg-[var(--main-color)] p-2   hover: bg-[var(--hover-color)]">AY</span>
                 </div>
 
                 <div class="flex">
                     <div class="arrow-left text-white bg-[var(--main-color)] rounded-full p-5 hover:bg-[var(--hover)]"></div>
-                    <div class=""></div>
+                    <div class="arrow-left text-white bg-[var(--main-color)] rounded-full p-5 hover:bg-[var(--hover)]"></div>
                 </div>
                 <div>
                     <div class="icon-reseaux"></div>
@@ -160,15 +160,15 @@
                         </figcaption>
                     </figure>
                 </div>
-                <div class="text-presentation">
+                <div class="">
                     <h4 class="text-[var(--main-color)] uppercase ">Notre Univers</h4>
                     <h2>Un restaurant  deux traditions</h2>
                     <p>À RestoHalal, la finesse de la cuisine chinoise rencontre la générosité de la cuisine européenne. Chaque plat est préparé sur place, avec des produits frais et dans le respect du halal. Entre amis, en famille ou en pause déjeuner, chacun trouve ici de quoi se régaler.</p>
-                    <a href="">En savoir plus </a>
+                    <a href="">En savoir plus <i class="fa-solid fa-arrow-right"></i> </a>
                 </div>
             </div>
         
-                 <marquee behavior="" direction="rtl">RestoHalal <span>.</span> Chinoise <span>.</span> Européenne <span>.</span> Porto-Novo <span>.</span> Restaurant <span>.</span> 100 % <span>.</span> Halal </marquee>
+                 <marquee class="" behavior="" direction="rtl">RestoHalal <span>.</span> Chinoise <span>.</span> Européenne <span>.</span> Porto-Novo <span>.</span> Restaurant <span>.</span> 100 % <span>.</span> Halal <span>.</span> Pour <span>.</span> Toi </marquee>
             
        </section>
 
@@ -179,20 +179,29 @@
              <h3> Ce que nos clients commandes encore et encore </h3>
            </hgroup>
            <article>
-                <div><img src="" alt=""></div>
-                <div class="plat-catégories"></div>
-                <div class="plat-name"></div>
                 <div>
-                    <div class="plat-description"></div>
-                    <div class="plat-price"></div>
+                    <div ><img src="" alt=""></div>
+                    <div class="plat-catégories"></div>
+                    <div class="plat-name"></div>
+                    <div>
+                        <div class="plat-description"></div>
+                        <div class="plat-price"></div>
+                    </div>
+                    <div>
+                        <a href="https://wa.me/22995309239" target="_blank" class="border border-transparent px-2 py-4 bg-[var(--main-color)] text-white font-semibold rounded-xl ">COMMANDER</a>
+                    </div>
                 </div>
-                <div><a href="" class="border border-transparent px-2 py-4 bg-[var(--main-color)] text-white font-semibold rounded-xl ">COMMANDER</a></div>
-           </article>
-       </section>
+            </article>
 
+           
+       </section>
+      <br>
+      <br>
+      <br>
         <!-- SECTION PLATS CATEGORIES CULINAIRES-->
        <section>
             <h1>Catégories culinaires</h1>
+
            <div>
                 <div class="entrée">
                     <img src="" alt="" srcset="">
@@ -210,10 +219,6 @@
                     <img src="" alt="" srcset="">
                     <h3>Boissons</h3>
                 </div>
-                <div class="Boissons">
-                    <img src="" alt="" srcset="">
-                    <h3>Boissons</h3>
-                </div>
                 <div class="crème">
                     <img src="" alt="" srcset="">
                     <h3>Crème</h3>
@@ -221,18 +226,29 @@
           </div>
        </section>
 
+      <br>
+      <br>
+      <br>
+
        <!-- SECTION FILTRES DYNAMIQUES -->
        
        <section>
-            <div class="filtres">
-                <button>Entrées</button>
-                <button>Plats</button>
-                <button>Desserts</button>
-                <button>Boissons</button>
-                <button>Crème</button>
+            <div class="filtres flex justify-evenly items-center gap-4">
+                <button value="drink" >Entrées</button>
+                <button value="main">Plats</button>
+                <button value="dessert">Desserts</button>
+                <button value="beverage">Boissons</button>
+                <button value="cream">Crème</button>
             </div>
+
+            <br>
+            <br>
+            <br>
+
              <div class="plat-filtre">
-                <div><img src="" alt=""></div>
+                <div>
+                    <img src="" alt="">
+                </div>
                 <div class="plat-catégories"></div>
                 <div class="plat-name"></div>
                 <div>
@@ -240,29 +256,182 @@
                     <div class="plat-price"></div>
                 </div>
              </div>
-            <a href="./menu.html" class="text-center">Réservez maintenant <i class="fa-solid fa-arrow-right i "></i> </a>
+            <a href="./menu.html" class="">Réservez maintenant <i class="fa-solid fa-arrow-right "></i></a>
        </section>
        
        <!-- SECTION AVANTAGES -->
 
        <section>
-        
+            <h3>AVANTAGES</h3>
+            <h2>Pourquoi choisir RestoHalal ?</h2>
+            <div>
+
+                <div class="avantages">
+                    <div class="avantages-icon"></div>
+                    <h4>100 % Halal</h4>
+                    <p>Nous nous engageons à respecter les normes halal dans la préparation de nos plats, garantissant ainsi une expérience culinaire conforme aux principes islamiques.</p>
+                </div>
+
+                <div class="avantages">
+                    <div class="avantages-icon"></div>
+                    <h4>Produits frais et fait maison</h4>
+                    <p>Nous sélectionnons soigneusement nos ingrédients pour garantir la fraîcheur et la qualité de chaque plat que nous servons à nos clients.</p>
+                </div>
+
+                <div class="avantages">
+                    <div class="avantages-icon"></div>
+                    <h4>Service rapide</h4>
+                    <p>Nous nous efforçons de fournir un service efficace et rapide, afin que nos clients puissent profiter de leur repas sans attendre longtemps.</p>
+                </div>
+
+                <div class="avantages">
+                    <div class="avantages-icon"></div>
+                    <h4>Réservation en ligne</h4>
+                    <p>Nous offrons la possibilité de réserver une table en ligne, permettant à nos clients de planifier leur visite à l'avance et d'assurer leur place.</p>
+                </div>
+
+                <div  class="avantages">
+                    <div class="avantages-icon"></div>
+                    <h4>Souple comme vous !</h4>
+                    <p>Nous offrons la possibilité de réserver une table en ligne, permettant à nos clients de planifier leur visite à l'avance et d'assurer leur place.</p>
+                </div>
+                </div>
+                        
+            </div>
+
+            <a href="https://wa.me/22995309239">Cliquez ici</a>
+
        </section>
 
        <!-- SECTION CTA -->
        <section>
+        <div>
+            <h2><span>Une envie ?</span> 
+                La carte complète vous attend.
+            </h2>
+            <h3>Découvrez tous nos plats, entrées, desserts et boissons.</h3>
+            <p>Plongez dans un monde où chaque détail est pensé pour éveiller vos sens. Notre chef et son équipe vous accueillent dans un espace d'exception pour une <span>soirée gastronomique inoubliable</span>, sublimée par 
+                des produits de saison et un service attentionné.</p>
+           <div>
+                <div>
+                    <span>Lundi - Samedi</span>
+                </div>
+                <div>
+                    <span>Dîner 20h - 00h</span>
+                </div>
+                <div>
+                    <span>+41 566 5 67 89</span>
+                </div>
 
+           </div>
+            <div class="cta-button">
+                <a href="./menu.html" class="bg-[var(--main-color)] px-4 py-2 rounded-lg text-white font-semibold hover:bg-[var(--hover)] ">Voir le menu complet <i class="fa-solid fa-arrow-right"></i>
+                </a>
+
+            </div>
        </section>
 
        <!-- SECTION CONTACT -->
         <section>
+            <h3>Contact</h3>
+           <div>
+             <h2>Rejoignez-nous</h2>
+            <div>
+                <div>
+                    <div class="icon-localisation"></div>
+                    <div>
+                        <h3>Adresse</h3>
+                        <p>RestoHalal, Porto-Novo, Bénin</p>
+                    </div>
+                </div>
+                <div>
+                    <div class="icon-phone"></div>
+                    <div>
+                        <h3>Telephone</h3>
+                        <p>+229 95 30 92 39</p>
+                    </div>
+                </div>
+                <div>
+                    <div class="icon-email"></div>
+                    <div>
+                        <h3>Email</h3>
+                        <p>restohalal@example.com</p>   
+                   </div>
+                </div>
+            </div>
+           </div>
+           <div class="local">
+            <div>
+                <img src="" alt="">
+                <div>
+                    <div></div>
+                    <div>
+                        <h4></h4>
+                        <h4></h4>
+                    </div>
+                </div>
+            </div>
+           </div>
 
         </section>
 
         <!-- SECTION FOOTER -->
          <footer>
-            
+            <div>
+                <div></div>
+                <div></div>
+                <div></div>
+            </div>
+            <div>
+                <h2>Liens internes</h2>
+                <nav>
+                    <a href="">Acceuil</a>
+                    <a href="">A propos</a>
+                    <a href="">Menu</a>
+                    <a href="">Réservation</a>
+                    <a href="">Contact</a>
+                </nav>
+            </div>
+            <div>
+                <h3>HORAIRES</h3>
+                <div>
+                    <p>lundi - Jeudi</p>
+                    <p>12:00 — 14:30 & 29:00 — 03:00</p>
+                </div>
+                <div>
+                    <p>Samedi</p>
+                    <p>12:00 — 00:00</p>
+                </div>
+                <div>
+                    <p>Dimanche</p>
+                    <p>12:00 — 00:00</p>
+                    <p>Fermé le vendredi</p>
+                </div>
+
+
+            </div>
+            <div>
+                <h3>ACTUALITES</h3>
+                <p>Recevez nos nouveautés, événements exclusifs et inspirations culinaires directement dans votre boîte mail.</p>
+                <div>
+                   <div>
+                    <div></div>
+                    <div>
+
+                    </div>
+                    <div>
+
+                    </div>
+                   </div>
+                </div>
+            </div>
+
+            <div>
+                <p>&copy; 2026 La Gastronomie Européenne et Chinoise. Tout droits réservés</p>
+                <p>Fait par <span>Yekini</span></p>
+            </div>
          </footer>
+        
+    </main>
 </body>
-   </div>
 </html>
